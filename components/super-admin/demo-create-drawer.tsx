@@ -29,10 +29,10 @@ export function DemoCreateDrawer({
   const [form, setForm] = useState({
     guestName: "",
     guestPhone: "",
-    hotelName: "",
-    hotelGroupId: "",
-    hotelId: "",
-    branchId: "",
+    hotelName: "azure-delhi",
+    hotelGroupId: "9d024753-9eae-4303-854e-4435dad07da5",
+    hotelId: "38f8350f-3bfe-47a8-ad56-a7decf54985c",
+    branchId: "ed8cdcce-222f-4049-b97e-a4e49349f406",
     roomNumber: "",
   });
 
